@@ -1,0 +1,1472 @@
+{
+    "_opponent_team": {
+        "p2: Iron Boulder": {
+            "_ability": "quarkdrive",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 100,
+            "_first_turn": true,
+            "_gender": "NEUTRAL",
+            "_item": "unknown_item",
+            "_last_details": "Iron Boulder, L77",
+            "_level": 77,
+            "_max_hp": 100,
+            "_name": "Iron Boulder",
+            "_revealed": true,
+            "_species": "ironboulder",
+            "_stats": {
+                "hp": null,
+                "atk": null,
+                "def": null,
+                "spa": null,
+                "spd": null,
+                "spe": null
+            },
+            "_type_2": "PSYCHIC"
+        },
+        "p2: Morpeko": {
+            "_ability": "hungerswitch",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 100,
+            "_first_turn": true,
+            "_gender": "MALE",
+            "_item": "unknown_item",
+            "_last_details": "Morpeko, L88, M",
+            "_level": 88,
+            "_max_hp": 100,
+            "_name": "Morpeko",
+            "_revealed": true,
+            "_species": "morpeko",
+            "_stats": {
+                "hp": null,
+                "atk": null,
+                "def": null,
+                "spa": null,
+                "spd": null,
+                "spe": null
+            },
+            "_type_2": "DARK"
+        }
+    },
+    "_team": {
+        "p1: Sneasler": {
+            "_ability": "poisontouch",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 250,
+            "_first_turn": true,
+            "_gender": "MALE",
+            "_item": "choiceband",
+            "_last_details": "Sneasler, L77, M",
+            "_last_request": {
+                "ident": "p1: Sneasler",
+                "details": "Sneasler, L77, M",
+                "condition": "250/250",
+                "active": true,
+                "stats": {
+                    "atk": 245,
+                    "def": 137,
+                    "spa": 106,
+                    "spd": 168,
+                    "spe": 229
+                },
+                "moves": [
+                    "throatchop",
+                    "uturn",
+                    "direclaw",
+                    "closecombat"
+                ],
+                "baseAbility": "poisontouch",
+                "item": "choiceband",
+                "pokeball": "pokeball",
+                "ability": "poisontouch",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Dark",
+                "terastallized": ""
+            },
+            "_level": 77,
+            "_max_hp": 250,
+            "_moves": {
+                "throatchop": {
+                    "_current_pp": 24,
+                    "_gen": 9,
+                    "_id": "throatchop"
+                },
+                "uturn": {
+                    "_current_pp": 32,
+                    "_gen": 9,
+                    "_id": "uturn"
+                },
+                "direclaw": {
+                    "_current_pp": 24,
+                    "_gen": 9,
+                    "_id": "direclaw"
+                },
+                "closecombat": {
+                    "_current_pp": 8,
+                    "_gen": 9,
+                    "_id": "closecombat"
+                }
+            },
+            "_name": "Sneasler",
+            "_revealed": true,
+            "_species": "sneasler",
+            "_stats": {
+                "hp": 250,
+                "atk": 245,
+                "def": 137,
+                "spa": 106,
+                "spd": 168,
+                "spe": 229
+            },
+            "_type_2": "POISON"
+        },
+        "p1: Sandy Shocks": {
+            "_ability": "protosynthesis",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 264,
+            "_first_turn": true,
+            "_gender": "NEUTRAL",
+            "_item": "lifeorb",
+            "_last_details": "Sandy Shocks, L79",
+            "_last_request": {
+                "ident": "p1: Sandy Shocks",
+                "details": "Sandy Shocks, L79",
+                "condition": "264/264",
+                "active": true,
+                "stats": {
+                    "atk": 132,
+                    "def": 199,
+                    "spa": 237,
+                    "spd": 180,
+                    "spe": 205
+                },
+                "moves": [
+                    "terablast",
+                    "voltswitch",
+                    "earthpower",
+                    "protect"
+                ],
+                "baseAbility": "protosynthesis",
+                "item": "lifeorb",
+                "pokeball": "pokeball",
+                "ability": "protosynthesis",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Ice",
+                "terastallized": ""
+            },
+            "_level": 79,
+            "_max_hp": 264,
+            "_moves": {
+                "terablast": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "terablast"
+                },
+                "voltswitch": {
+                    "_current_pp": 32,
+                    "_gen": 9,
+                    "_id": "voltswitch"
+                },
+                "earthpower": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "earthpower"
+                },
+                "protect": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "protect"
+                }
+            },
+            "_name": "Sandy Shocks",
+            "_revealed": true,
+            "_species": "sandyshocks",
+            "_stats": {
+                "hp": 264,
+                "atk": 132,
+                "def": 199,
+                "spa": 237,
+                "spd": 180,
+                "spe": 205
+            },
+            "_type_2": "GROUND"
+        },
+        "p1: Hatterene": {
+            "_ability": "magicbounce",
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 233,
+            "_gender": "FEMALE",
+            "_item": "lifeorb",
+            "_last_details": "Hatterene, L84, F",
+            "_last_request": {
+                "ident": "p1: Hatterene",
+                "details": "Hatterene, L84, F",
+                "condition": "233/233",
+                "active": false,
+                "stats": {
+                    "atk": 156,
+                    "def": 208,
+                    "spa": 277,
+                    "spd": 221,
+                    "spe": 53
+                },
+                "moves": [
+                    "psychic",
+                    "protect",
+                    "dazzlinggleam",
+                    "trickroom"
+                ],
+                "baseAbility": "magicbounce",
+                "item": "lifeorb",
+                "pokeball": "pokeball",
+                "ability": "magicbounce",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Steel",
+                "terastallized": ""
+            },
+            "_level": 84,
+            "_max_hp": 233,
+            "_moves": {
+                "psychic": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "psychic"
+                },
+                "protect": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "protect"
+                },
+                "dazzlinggleam": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "dazzlinggleam"
+                },
+                "trickroom": {
+                    "_current_pp": 8,
+                    "_gen": 9,
+                    "_id": "trickroom"
+                }
+            },
+            "_name": "Hatterene",
+            "_species": "hatterene",
+            "_stats": {
+                "hp": 233,
+                "atk": 156,
+                "def": 208,
+                "spa": 277,
+                "spd": 221,
+                "spe": 53
+            },
+            "_type_2": "FAIRY"
+        },
+        "p1: Volcanion": {
+            "_ability": "waterabsorb",
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 244,
+            "_gender": "NEUTRAL",
+            "_item": "assaultvest",
+            "_last_details": "Volcanion, L75",
+            "_last_request": {
+                "ident": "p1: Volcanion",
+                "details": "Volcanion, L75",
+                "condition": "244/244",
+                "active": false,
+                "stats": {
+                    "atk": 170,
+                    "def": 224,
+                    "spa": 239,
+                    "spd": 179,
+                    "spe": 149
+                },
+                "moves": [
+                    "heatwave",
+                    "steameruption",
+                    "earthpower",
+                    "sludgebomb"
+                ],
+                "baseAbility": "waterabsorb",
+                "item": "assaultvest",
+                "pokeball": "pokeball",
+                "ability": "waterabsorb",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Ground",
+                "terastallized": ""
+            },
+            "_level": 75,
+            "_max_hp": 244,
+            "_moves": {
+                "heatwave": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "heatwave"
+                },
+                "steameruption": {
+                    "_current_pp": 8,
+                    "_gen": 9,
+                    "_id": "steameruption"
+                },
+                "earthpower": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "earthpower"
+                },
+                "sludgebomb": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "sludgebomb"
+                }
+            },
+            "_name": "Volcanion",
+            "_species": "volcanion",
+            "_stats": {
+                "hp": 244,
+                "atk": 170,
+                "def": 224,
+                "spa": 239,
+                "spd": 179,
+                "spe": 149
+            },
+            "_type_2": "WATER"
+        },
+        "p1: Granbull": {
+            "_ability": "intimidate",
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 302,
+            "_gender": "FEMALE",
+            "_item": "assaultvest",
+            "_last_details": "Granbull, L88, F",
+            "_last_request": {
+                "ident": "p1: Granbull",
+                "details": "Granbull, L88, F",
+                "condition": "302/302",
+                "active": false,
+                "stats": {
+                    "atk": 261,
+                    "def": 182,
+                    "spa": 156,
+                    "spd": 156,
+                    "spe": 129
+                },
+                "moves": [
+                    "superfang",
+                    "playrough",
+                    "stompingtantrum",
+                    "closecombat"
+                ],
+                "baseAbility": "intimidate",
+                "item": "assaultvest",
+                "pokeball": "pokeball",
+                "ability": "intimidate",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Steel",
+                "terastallized": ""
+            },
+            "_level": 88,
+            "_max_hp": 302,
+            "_moves": {
+                "superfang": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "superfang"
+                },
+                "playrough": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "playrough"
+                },
+                "stompingtantrum": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "stompingtantrum"
+                },
+                "closecombat": {
+                    "_current_pp": 8,
+                    "_gen": 9,
+                    "_id": "closecombat"
+                }
+            },
+            "_name": "Granbull",
+            "_species": "granbull",
+            "_stats": {
+                "hp": 302,
+                "atk": 261,
+                "def": 182,
+                "spa": 156,
+                "spd": 156,
+                "spe": 129
+            }
+        },
+        "p1: Porygon-Z": {
+            "_ability": "adaptability",
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 280,
+            "_gender": "NEUTRAL",
+            "_item": "choicespecs",
+            "_last_details": "Porygon-Z, L84",
+            "_last_request": {
+                "ident": "p1: Porygon-Z",
+                "details": "Porygon-Z, L84",
+                "condition": "280/280",
+                "active": false,
+                "stats": {
+                    "atk": 139,
+                    "def": 166,
+                    "spa": 275,
+                    "spd": 174,
+                    "spe": 199
+                },
+                "moves": [
+                    "triattack",
+                    "trick",
+                    "swift",
+                    "shadowball"
+                ],
+                "baseAbility": "adaptability",
+                "item": "choicespecs",
+                "pokeball": "pokeball",
+                "ability": "adaptability",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Ghost",
+                "terastallized": ""
+            },
+            "_level": 84,
+            "_max_hp": 280,
+            "_moves": {
+                "triattack": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "triattack"
+                },
+                "trick": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "trick"
+                },
+                "swift": {
+                    "_current_pp": 32,
+                    "_gen": 9,
+                    "_id": "swift"
+                },
+                "shadowball": {
+                    "_current_pp": 24,
+                    "_gen": 9,
+                    "_id": "shadowball"
+                }
+            },
+            "_name": "Porygon-Z",
+            "_species": "porygonz",
+            "_stats": {
+                "hp": 280,
+                "atk": 139,
+                "def": 166,
+                "spa": 275,
+                "spd": 174,
+                "spe": 199
+            }
+        }
+    },
+    "_active_pokemon": {
+        "p1a": {
+            "_ability": "poisontouch",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 250,
+            "_first_turn": true,
+            "_gender": "MALE",
+            "_item": "choiceband",
+            "_last_details": "Sneasler, L77, M",
+            "_last_request": {
+                "ident": "p1: Sneasler",
+                "details": "Sneasler, L77, M",
+                "condition": "250/250",
+                "active": true,
+                "stats": {
+                    "atk": 245,
+                    "def": 137,
+                    "spa": 106,
+                    "spd": 168,
+                    "spe": 229
+                },
+                "moves": [
+                    "throatchop",
+                    "uturn",
+                    "direclaw",
+                    "closecombat"
+                ],
+                "baseAbility": "poisontouch",
+                "item": "choiceband",
+                "pokeball": "pokeball",
+                "ability": "poisontouch",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Dark",
+                "terastallized": ""
+            },
+            "_level": 77,
+            "_max_hp": 250,
+            "_moves": {
+                "throatchop": {
+                    "_current_pp": 24,
+                    "_gen": 9,
+                    "_id": "throatchop"
+                },
+                "uturn": {
+                    "_current_pp": 32,
+                    "_gen": 9,
+                    "_id": "uturn"
+                },
+                "direclaw": {
+                    "_current_pp": 24,
+                    "_gen": 9,
+                    "_id": "direclaw"
+                },
+                "closecombat": {
+                    "_current_pp": 8,
+                    "_gen": 9,
+                    "_id": "closecombat"
+                }
+            },
+            "_name": "Sneasler",
+            "_revealed": true,
+            "_species": "sneasler",
+            "_stats": {
+                "hp": 250,
+                "atk": 245,
+                "def": 137,
+                "spa": 106,
+                "spd": 168,
+                "spe": 229
+            },
+            "_type_2": "POISON"
+        },
+        "p1b": {
+            "_ability": "protosynthesis",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 264,
+            "_first_turn": true,
+            "_gender": "NEUTRAL",
+            "_item": "lifeorb",
+            "_last_details": "Sandy Shocks, L79",
+            "_last_request": {
+                "ident": "p1: Sandy Shocks",
+                "details": "Sandy Shocks, L79",
+                "condition": "264/264",
+                "active": true,
+                "stats": {
+                    "atk": 132,
+                    "def": 199,
+                    "spa": 237,
+                    "spd": 180,
+                    "spe": 205
+                },
+                "moves": [
+                    "terablast",
+                    "voltswitch",
+                    "earthpower",
+                    "protect"
+                ],
+                "baseAbility": "protosynthesis",
+                "item": "lifeorb",
+                "pokeball": "pokeball",
+                "ability": "protosynthesis",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Ice",
+                "terastallized": ""
+            },
+            "_level": 79,
+            "_max_hp": 264,
+            "_moves": {
+                "terablast": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "terablast"
+                },
+                "voltswitch": {
+                    "_current_pp": 32,
+                    "_gen": 9,
+                    "_id": "voltswitch"
+                },
+                "earthpower": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "earthpower"
+                },
+                "protect": {
+                    "_current_pp": 16,
+                    "_gen": 9,
+                    "_id": "protect"
+                }
+            },
+            "_name": "Sandy Shocks",
+            "_revealed": true,
+            "_species": "sandyshocks",
+            "_stats": {
+                "hp": 264,
+                "atk": 132,
+                "def": 199,
+                "spa": 237,
+                "spd": 180,
+                "spe": 205
+            },
+            "_type_2": "GROUND"
+        }
+    },
+    "_available_moves": [
+        [
+            {
+                "_current_pp": 24,
+                "_gen": 9,
+                "_id": "throatchop"
+            },
+            {
+                "_current_pp": 32,
+                "_gen": 9,
+                "_id": "uturn"
+            },
+            {
+                "_current_pp": 24,
+                "_gen": 9,
+                "_id": "direclaw"
+            },
+            {
+                "_current_pp": 8,
+                "_gen": 9,
+                "_id": "closecombat"
+            }
+        ],
+        [
+            {
+                "_current_pp": 16,
+                "_gen": 9,
+                "_id": "terablast"
+            },
+            {
+                "_current_pp": 32,
+                "_gen": 9,
+                "_id": "voltswitch"
+            },
+            {
+                "_current_pp": 16,
+                "_gen": 9,
+                "_id": "earthpower"
+            },
+            {
+                "_current_pp": 16,
+                "_gen": 9,
+                "_id": "protect"
+            }
+        ]
+    ],
+    "_available_switches": [
+        [
+            {
+                "_ability": "magicbounce",
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 233,
+                "_gender": "FEMALE",
+                "_item": "lifeorb",
+                "_last_details": "Hatterene, L84, F",
+                "_last_request": {
+                    "ident": "p1: Hatterene",
+                    "details": "Hatterene, L84, F",
+                    "condition": "233/233",
+                    "active": false,
+                    "stats": {
+                        "atk": 156,
+                        "def": 208,
+                        "spa": 277,
+                        "spd": 221,
+                        "spe": 53
+                    },
+                    "moves": [
+                        "psychic",
+                        "protect",
+                        "dazzlinggleam",
+                        "trickroom"
+                    ],
+                    "baseAbility": "magicbounce",
+                    "item": "lifeorb",
+                    "pokeball": "pokeball",
+                    "ability": "magicbounce",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Steel",
+                    "terastallized": ""
+                },
+                "_level": 84,
+                "_max_hp": 233,
+                "_moves": {
+                    "psychic": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "psychic"
+                    },
+                    "protect": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "protect"
+                    },
+                    "dazzlinggleam": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "dazzlinggleam"
+                    },
+                    "trickroom": {
+                        "_current_pp": 8,
+                        "_gen": 9,
+                        "_id": "trickroom"
+                    }
+                },
+                "_name": "Hatterene",
+                "_species": "hatterene",
+                "_stats": {
+                    "hp": 233,
+                    "atk": 156,
+                    "def": 208,
+                    "spa": 277,
+                    "spd": 221,
+                    "spe": 53
+                },
+                "_type_2": "FAIRY"
+            },
+            {
+                "_ability": "waterabsorb",
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 244,
+                "_gender": "NEUTRAL",
+                "_item": "assaultvest",
+                "_last_details": "Volcanion, L75",
+                "_last_request": {
+                    "ident": "p1: Volcanion",
+                    "details": "Volcanion, L75",
+                    "condition": "244/244",
+                    "active": false,
+                    "stats": {
+                        "atk": 170,
+                        "def": 224,
+                        "spa": 239,
+                        "spd": 179,
+                        "spe": 149
+                    },
+                    "moves": [
+                        "heatwave",
+                        "steameruption",
+                        "earthpower",
+                        "sludgebomb"
+                    ],
+                    "baseAbility": "waterabsorb",
+                    "item": "assaultvest",
+                    "pokeball": "pokeball",
+                    "ability": "waterabsorb",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Ground",
+                    "terastallized": ""
+                },
+                "_level": 75,
+                "_max_hp": 244,
+                "_moves": {
+                    "heatwave": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "heatwave"
+                    },
+                    "steameruption": {
+                        "_current_pp": 8,
+                        "_gen": 9,
+                        "_id": "steameruption"
+                    },
+                    "earthpower": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "earthpower"
+                    },
+                    "sludgebomb": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "sludgebomb"
+                    }
+                },
+                "_name": "Volcanion",
+                "_species": "volcanion",
+                "_stats": {
+                    "hp": 244,
+                    "atk": 170,
+                    "def": 224,
+                    "spa": 239,
+                    "spd": 179,
+                    "spe": 149
+                },
+                "_type_2": "WATER"
+            },
+            {
+                "_ability": "intimidate",
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 302,
+                "_gender": "FEMALE",
+                "_item": "assaultvest",
+                "_last_details": "Granbull, L88, F",
+                "_last_request": {
+                    "ident": "p1: Granbull",
+                    "details": "Granbull, L88, F",
+                    "condition": "302/302",
+                    "active": false,
+                    "stats": {
+                        "atk": 261,
+                        "def": 182,
+                        "spa": 156,
+                        "spd": 156,
+                        "spe": 129
+                    },
+                    "moves": [
+                        "superfang",
+                        "playrough",
+                        "stompingtantrum",
+                        "closecombat"
+                    ],
+                    "baseAbility": "intimidate",
+                    "item": "assaultvest",
+                    "pokeball": "pokeball",
+                    "ability": "intimidate",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Steel",
+                    "terastallized": ""
+                },
+                "_level": 88,
+                "_max_hp": 302,
+                "_moves": {
+                    "superfang": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "superfang"
+                    },
+                    "playrough": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "playrough"
+                    },
+                    "stompingtantrum": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "stompingtantrum"
+                    },
+                    "closecombat": {
+                        "_current_pp": 8,
+                        "_gen": 9,
+                        "_id": "closecombat"
+                    }
+                },
+                "_name": "Granbull",
+                "_species": "granbull",
+                "_stats": {
+                    "hp": 302,
+                    "atk": 261,
+                    "def": 182,
+                    "spa": 156,
+                    "spd": 156,
+                    "spe": 129
+                }
+            },
+            {
+                "_ability": "adaptability",
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 280,
+                "_gender": "NEUTRAL",
+                "_item": "choicespecs",
+                "_last_details": "Porygon-Z, L84",
+                "_last_request": {
+                    "ident": "p1: Porygon-Z",
+                    "details": "Porygon-Z, L84",
+                    "condition": "280/280",
+                    "active": false,
+                    "stats": {
+                        "atk": 139,
+                        "def": 166,
+                        "spa": 275,
+                        "spd": 174,
+                        "spe": 199
+                    },
+                    "moves": [
+                        "triattack",
+                        "trick",
+                        "swift",
+                        "shadowball"
+                    ],
+                    "baseAbility": "adaptability",
+                    "item": "choicespecs",
+                    "pokeball": "pokeball",
+                    "ability": "adaptability",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Ghost",
+                    "terastallized": ""
+                },
+                "_level": 84,
+                "_max_hp": 280,
+                "_moves": {
+                    "triattack": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "triattack"
+                    },
+                    "trick": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "trick"
+                    },
+                    "swift": {
+                        "_current_pp": 32,
+                        "_gen": 9,
+                        "_id": "swift"
+                    },
+                    "shadowball": {
+                        "_current_pp": 24,
+                        "_gen": 9,
+                        "_id": "shadowball"
+                    }
+                },
+                "_name": "Porygon-Z",
+                "_species": "porygonz",
+                "_stats": {
+                    "hp": 280,
+                    "atk": 139,
+                    "def": 166,
+                    "spa": 275,
+                    "spd": 174,
+                    "spe": 199
+                }
+            }
+        ],
+        [
+            {
+                "_ability": "magicbounce",
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 233,
+                "_gender": "FEMALE",
+                "_item": "lifeorb",
+                "_last_details": "Hatterene, L84, F",
+                "_last_request": {
+                    "ident": "p1: Hatterene",
+                    "details": "Hatterene, L84, F",
+                    "condition": "233/233",
+                    "active": false,
+                    "stats": {
+                        "atk": 156,
+                        "def": 208,
+                        "spa": 277,
+                        "spd": 221,
+                        "spe": 53
+                    },
+                    "moves": [
+                        "psychic",
+                        "protect",
+                        "dazzlinggleam",
+                        "trickroom"
+                    ],
+                    "baseAbility": "magicbounce",
+                    "item": "lifeorb",
+                    "pokeball": "pokeball",
+                    "ability": "magicbounce",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Steel",
+                    "terastallized": ""
+                },
+                "_level": 84,
+                "_max_hp": 233,
+                "_moves": {
+                    "psychic": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "psychic"
+                    },
+                    "protect": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "protect"
+                    },
+                    "dazzlinggleam": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "dazzlinggleam"
+                    },
+                    "trickroom": {
+                        "_current_pp": 8,
+                        "_gen": 9,
+                        "_id": "trickroom"
+                    }
+                },
+                "_name": "Hatterene",
+                "_species": "hatterene",
+                "_stats": {
+                    "hp": 233,
+                    "atk": 156,
+                    "def": 208,
+                    "spa": 277,
+                    "spd": 221,
+                    "spe": 53
+                },
+                "_type_2": "FAIRY"
+            },
+            {
+                "_ability": "waterabsorb",
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 244,
+                "_gender": "NEUTRAL",
+                "_item": "assaultvest",
+                "_last_details": "Volcanion, L75",
+                "_last_request": {
+                    "ident": "p1: Volcanion",
+                    "details": "Volcanion, L75",
+                    "condition": "244/244",
+                    "active": false,
+                    "stats": {
+                        "atk": 170,
+                        "def": 224,
+                        "spa": 239,
+                        "spd": 179,
+                        "spe": 149
+                    },
+                    "moves": [
+                        "heatwave",
+                        "steameruption",
+                        "earthpower",
+                        "sludgebomb"
+                    ],
+                    "baseAbility": "waterabsorb",
+                    "item": "assaultvest",
+                    "pokeball": "pokeball",
+                    "ability": "waterabsorb",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Ground",
+                    "terastallized": ""
+                },
+                "_level": 75,
+                "_max_hp": 244,
+                "_moves": {
+                    "heatwave": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "heatwave"
+                    },
+                    "steameruption": {
+                        "_current_pp": 8,
+                        "_gen": 9,
+                        "_id": "steameruption"
+                    },
+                    "earthpower": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "earthpower"
+                    },
+                    "sludgebomb": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "sludgebomb"
+                    }
+                },
+                "_name": "Volcanion",
+                "_species": "volcanion",
+                "_stats": {
+                    "hp": 244,
+                    "atk": 170,
+                    "def": 224,
+                    "spa": 239,
+                    "spd": 179,
+                    "spe": 149
+                },
+                "_type_2": "WATER"
+            },
+            {
+                "_ability": "intimidate",
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 302,
+                "_gender": "FEMALE",
+                "_item": "assaultvest",
+                "_last_details": "Granbull, L88, F",
+                "_last_request": {
+                    "ident": "p1: Granbull",
+                    "details": "Granbull, L88, F",
+                    "condition": "302/302",
+                    "active": false,
+                    "stats": {
+                        "atk": 261,
+                        "def": 182,
+                        "spa": 156,
+                        "spd": 156,
+                        "spe": 129
+                    },
+                    "moves": [
+                        "superfang",
+                        "playrough",
+                        "stompingtantrum",
+                        "closecombat"
+                    ],
+                    "baseAbility": "intimidate",
+                    "item": "assaultvest",
+                    "pokeball": "pokeball",
+                    "ability": "intimidate",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Steel",
+                    "terastallized": ""
+                },
+                "_level": 88,
+                "_max_hp": 302,
+                "_moves": {
+                    "superfang": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "superfang"
+                    },
+                    "playrough": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "playrough"
+                    },
+                    "stompingtantrum": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "stompingtantrum"
+                    },
+                    "closecombat": {
+                        "_current_pp": 8,
+                        "_gen": 9,
+                        "_id": "closecombat"
+                    }
+                },
+                "_name": "Granbull",
+                "_species": "granbull",
+                "_stats": {
+                    "hp": 302,
+                    "atk": 261,
+                    "def": 182,
+                    "spa": 156,
+                    "spd": 156,
+                    "spe": 129
+                }
+            },
+            {
+                "_ability": "adaptability",
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 280,
+                "_gender": "NEUTRAL",
+                "_item": "choicespecs",
+                "_last_details": "Porygon-Z, L84",
+                "_last_request": {
+                    "ident": "p1: Porygon-Z",
+                    "details": "Porygon-Z, L84",
+                    "condition": "280/280",
+                    "active": false,
+                    "stats": {
+                        "atk": 139,
+                        "def": 166,
+                        "spa": 275,
+                        "spd": 174,
+                        "spe": 199
+                    },
+                    "moves": [
+                        "triattack",
+                        "trick",
+                        "swift",
+                        "shadowball"
+                    ],
+                    "baseAbility": "adaptability",
+                    "item": "choicespecs",
+                    "pokeball": "pokeball",
+                    "ability": "adaptability",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Ghost",
+                    "terastallized": ""
+                },
+                "_level": 84,
+                "_max_hp": 280,
+                "_moves": {
+                    "triattack": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "triattack"
+                    },
+                    "trick": {
+                        "_current_pp": 16,
+                        "_gen": 9,
+                        "_id": "trick"
+                    },
+                    "swift": {
+                        "_current_pp": 32,
+                        "_gen": 9,
+                        "_id": "swift"
+                    },
+                    "shadowball": {
+                        "_current_pp": 24,
+                        "_gen": 9,
+                        "_id": "shadowball"
+                    }
+                },
+                "_name": "Porygon-Z",
+                "_species": "porygonz",
+                "_stats": {
+                    "hp": 280,
+                    "atk": 139,
+                    "def": 166,
+                    "spa": 275,
+                    "spd": 174,
+                    "spe": 199
+                }
+            }
+        ]
+    ],
+    "_can_dynamax": [
+        false,
+        false
+    ],
+    "_can_mega_evolve": [
+        false,
+        false
+    ],
+    "_can_tera": [
+        true,
+        true
+    ],
+    "_can_z_move": [
+        false,
+        false
+    ],
+    "_force_switch": [
+        false,
+        false
+    ],
+    "_maybe_trapped": [
+        false,
+        false
+    ],
+    "_opponent_active_pokemon": {
+        "p2a": {
+            "_ability": "quarkdrive",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 100,
+            "_first_turn": true,
+            "_gender": "NEUTRAL",
+            "_item": "unknown_item",
+            "_last_details": "Iron Boulder, L77",
+            "_level": 77,
+            "_max_hp": 100,
+            "_name": "Iron Boulder",
+            "_revealed": true,
+            "_species": "ironboulder",
+            "_stats": {
+                "hp": null,
+                "atk": null,
+                "def": null,
+                "spa": null,
+                "spd": null,
+                "spe": null
+            },
+            "_type_2": "PSYCHIC"
+        },
+        "p2b": {
+            "_ability": "hungerswitch",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 100,
+            "_first_turn": true,
+            "_gender": "MALE",
+            "_item": "unknown_item",
+            "_last_details": "Morpeko, L88, M",
+            "_level": 88,
+            "_max_hp": 100,
+            "_name": "Morpeko",
+            "_revealed": true,
+            "_species": "morpeko",
+            "_stats": {
+                "hp": null,
+                "atk": null,
+                "def": null,
+                "spa": null,
+                "spd": null,
+                "spe": null
+            },
+            "_type_2": "DARK"
+        }
+    },
+    "_trapped": [
+        false,
+        false
+    ]
+}

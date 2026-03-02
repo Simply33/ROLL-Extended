@@ -1,0 +1,1997 @@
+{
+    "_dynamax_turn": null,
+    "_fields": {},
+    "_opponent_dynamax_turn": null,
+    "_opponent_rating": null,
+    "_opponent_side_conditions": {},
+    "_opponent_team": {
+        "p2: Arceus": {
+            "_ability": "multitype",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 100,
+            "_effects": {},
+            "_first_turn": true,
+            "_gender": "NEUTRAL",
+            "_item": "unknown_item",
+            "_last_details": "Arceus-Flying, L70",
+            "_last_request": {},
+            "_level": 70,
+            "_max_hp": 100,
+            "_moves": {},
+            "_must_recharge": false,
+            "_name": "Arceus",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": true,
+            "_shiny": false,
+            "_species": "arceusflying",
+            "_stats": {
+                "hp": null,
+                "atk": null,
+                "def": null,
+                "spa": null,
+                "spd": null,
+                "spe": null
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": null
+        },
+        "p2: Ceruledge": {
+            "_ability": null,
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 100,
+            "_effects": {},
+            "_first_turn": true,
+            "_gender": "MALE",
+            "_item": "unknown_item",
+            "_last_details": "Ceruledge, L80, M",
+            "_last_request": {},
+            "_level": 80,
+            "_max_hp": 100,
+            "_moves": {},
+            "_must_recharge": false,
+            "_name": "Ceruledge",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": true,
+            "_shiny": false,
+            "_species": "ceruledge",
+            "_stats": {
+                "hp": null,
+                "atk": null,
+                "def": null,
+                "spa": null,
+                "spd": null,
+                "spe": null
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": "GHOST"
+        }
+    },
+    "_opponent_used_dynamax": false,
+    "_opponent_used_mega_evolve": false,
+    "_opponent_used_tera": false,
+    "_opponent_used_z_move": false,
+    "_rating": null,
+    "_reviving": false,
+    "_side_conditions": {},
+    "_team": {
+        "p1: Delibird": {
+            "_ability": "vitalspirit",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 252,
+            "_effects": {},
+            "_first_turn": true,
+            "_gender": "MALE",
+            "_item": "sitrusberry",
+            "_last_details": "Delibird, M",
+            "_last_request": {
+                "ident": "p1: Delibird",
+                "details": "Delibird, M",
+                "condition": "252/252",
+                "active": true,
+                "stats": {
+                    "atk": 167,
+                    "def": 147,
+                    "spa": 187,
+                    "spd": 147,
+                    "spe": 207
+                },
+                "moves": [
+                    "bravebird",
+                    "helpinghand",
+                    "fakeout",
+                    "icywind"
+                ],
+                "baseAbility": "vitalspirit",
+                "item": "sitrusberry",
+                "pokeball": "pokeball",
+                "ability": "vitalspirit",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Steel",
+                "terastallized": ""
+            },
+            "_level": 100,
+            "_max_hp": 252,
+            "_moves": {
+                "bravebird": {
+                    "_base_power_override": null,
+                    "_current_pp": 24,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "bravebird",
+                    "_is_empty": false
+                },
+                "helpinghand": {
+                    "_base_power_override": null,
+                    "_current_pp": 32,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "helpinghand",
+                    "_is_empty": false
+                },
+                "fakeout": {
+                    "_base_power_override": null,
+                    "_current_pp": 16,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "fakeout",
+                    "_is_empty": false
+                },
+                "icywind": {
+                    "_base_power_override": null,
+                    "_current_pp": 24,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "icywind",
+                    "_is_empty": false
+                }
+            },
+            "_must_recharge": false,
+            "_name": "Delibird",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": true,
+            "_shiny": false,
+            "_species": "delibird",
+            "_stats": {
+                "hp": 252,
+                "atk": 167,
+                "def": 147,
+                "spa": 187,
+                "spd": 147,
+                "spe": 207
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": "FLYING"
+        },
+        "p1: Tentacruel": {
+            "_ability": "clearbody",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 275,
+            "_effects": {},
+            "_first_turn": true,
+            "_gender": "MALE",
+            "_item": "assaultvest",
+            "_last_details": "Tentacruel, L85, M",
+            "_last_request": {
+                "ident": "p1: Tentacruel",
+                "details": "Tentacruel, L85, M",
+                "condition": "275/275",
+                "active": true,
+                "stats": {
+                    "atk": 168,
+                    "def": 159,
+                    "spa": 185,
+                    "spd": 253,
+                    "spe": 219
+                },
+                "moves": [
+                    "acidspray",
+                    "knockoff",
+                    "hydropump",
+                    "sludgebomb"
+                ],
+                "baseAbility": "clearbody",
+                "item": "assaultvest",
+                "pokeball": "pokeball",
+                "ability": "clearbody",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Grass",
+                "terastallized": ""
+            },
+            "_level": 85,
+            "_max_hp": 275,
+            "_moves": {
+                "acidspray": {
+                    "_base_power_override": null,
+                    "_current_pp": 32,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "acidspray",
+                    "_is_empty": false
+                },
+                "knockoff": {
+                    "_base_power_override": null,
+                    "_current_pp": 32,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "knockoff",
+                    "_is_empty": false
+                },
+                "hydropump": {
+                    "_base_power_override": null,
+                    "_current_pp": 8,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "hydropump",
+                    "_is_empty": false
+                },
+                "sludgebomb": {
+                    "_base_power_override": null,
+                    "_current_pp": 16,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "sludgebomb",
+                    "_is_empty": false
+                }
+            },
+            "_must_recharge": false,
+            "_name": "Tentacruel",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": true,
+            "_shiny": false,
+            "_species": "tentacruel",
+            "_stats": {
+                "hp": 275,
+                "atk": 168,
+                "def": 159,
+                "spa": 185,
+                "spd": 253,
+                "spe": 219
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": "POISON"
+        },
+        "p1: Skuntank": {
+            "_ability": "aftermath",
+            "_active": false,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 314,
+            "_effects": {},
+            "_first_turn": false,
+            "_gender": "FEMALE",
+            "_item": "lifeorb",
+            "_last_details": "Skuntank, L85, F",
+            "_last_request": {
+                "ident": "p1: Skuntank",
+                "details": "Skuntank, L85, F",
+                "condition": "314/314",
+                "active": false,
+                "stats": {
+                    "atk": 207,
+                    "def": 163,
+                    "spa": 169,
+                    "spd": 152,
+                    "spe": 192
+                },
+                "moves": [
+                    "gunkshot",
+                    "knockoff",
+                    "toxicspikes",
+                    "fireblast"
+                ],
+                "baseAbility": "aftermath",
+                "item": "lifeorb",
+                "pokeball": "pokeball",
+                "ability": "aftermath",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Flying",
+                "terastallized": ""
+            },
+            "_level": 85,
+            "_max_hp": 314,
+            "_moves": {
+                "gunkshot": {
+                    "_base_power_override": null,
+                    "_current_pp": 8,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "gunkshot",
+                    "_is_empty": false
+                },
+                "knockoff": {
+                    "_base_power_override": null,
+                    "_current_pp": 32,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "knockoff",
+                    "_is_empty": false
+                },
+                "toxicspikes": {
+                    "_base_power_override": null,
+                    "_current_pp": 32,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "toxicspikes",
+                    "_is_empty": false
+                },
+                "fireblast": {
+                    "_base_power_override": null,
+                    "_current_pp": 8,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "fireblast",
+                    "_is_empty": false
+                }
+            },
+            "_must_recharge": false,
+            "_name": "Skuntank",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": false,
+            "_shiny": false,
+            "_species": "skuntank",
+            "_stats": {
+                "hp": 314,
+                "atk": 207,
+                "def": 163,
+                "spa": 169,
+                "spd": 152,
+                "spe": 192
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": "DARK"
+        },
+        "p1: Clefable": {
+            "_ability": "magicguard",
+            "_active": false,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 307,
+            "_effects": {},
+            "_first_turn": false,
+            "_gender": "MALE",
+            "_item": "lifeorb",
+            "_last_details": "Clefable, L87, M",
+            "_last_request": {
+                "ident": "p1: Clefable",
+                "details": "Clefable, L87, M",
+                "condition": "307/307",
+                "active": false,
+                "stats": {
+                    "atk": 172,
+                    "def": 177,
+                    "spa": 215,
+                    "spd": 206,
+                    "spe": 154
+                },
+                "moves": [
+                    "icywind",
+                    "moonblast",
+                    "knockoff",
+                    "healpulse"
+                ],
+                "baseAbility": "magicguard",
+                "item": "lifeorb",
+                "pokeball": "pokeball",
+                "ability": "magicguard",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Fire",
+                "terastallized": ""
+            },
+            "_level": 87,
+            "_max_hp": 307,
+            "_moves": {
+                "icywind": {
+                    "_base_power_override": null,
+                    "_current_pp": 24,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "icywind",
+                    "_is_empty": false
+                },
+                "moonblast": {
+                    "_base_power_override": null,
+                    "_current_pp": 24,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "moonblast",
+                    "_is_empty": false
+                },
+                "knockoff": {
+                    "_base_power_override": null,
+                    "_current_pp": 32,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "knockoff",
+                    "_is_empty": false
+                },
+                "healpulse": {
+                    "_base_power_override": null,
+                    "_current_pp": 16,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "healpulse",
+                    "_is_empty": false
+                }
+            },
+            "_must_recharge": false,
+            "_name": "Clefable",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": false,
+            "_shiny": false,
+            "_species": "clefable",
+            "_stats": {
+                "hp": 307,
+                "atk": 172,
+                "def": 177,
+                "spa": 215,
+                "spd": 206,
+                "spe": 154
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": null
+        },
+        "p1: Magnezone": {
+            "_ability": "sturdy",
+            "_active": false,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 255,
+            "_effects": {},
+            "_first_turn": false,
+            "_gender": "NEUTRAL",
+            "_item": "assaultvest",
+            "_last_details": "Magnezone, L84",
+            "_last_request": {
+                "ident": "p1: Magnezone",
+                "details": "Magnezone, L84",
+                "condition": "255/255",
+                "active": false,
+                "stats": {
+                    "atk": 122,
+                    "def": 241,
+                    "spa": 267,
+                    "spd": 199,
+                    "spe": 149
+                },
+                "moves": [
+                    "electroweb",
+                    "bodypress",
+                    "flashcannon",
+                    "thunderbolt"
+                ],
+                "baseAbility": "sturdy",
+                "item": "assaultvest",
+                "pokeball": "pokeball",
+                "ability": "sturdy",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Flying",
+                "terastallized": ""
+            },
+            "_level": 84,
+            "_max_hp": 255,
+            "_moves": {
+                "electroweb": {
+                    "_base_power_override": null,
+                    "_current_pp": 24,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "electroweb",
+                    "_is_empty": false
+                },
+                "bodypress": {
+                    "_base_power_override": null,
+                    "_current_pp": 16,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "bodypress",
+                    "_is_empty": false
+                },
+                "flashcannon": {
+                    "_base_power_override": null,
+                    "_current_pp": 16,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "flashcannon",
+                    "_is_empty": false
+                },
+                "thunderbolt": {
+                    "_base_power_override": null,
+                    "_current_pp": 24,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "thunderbolt",
+                    "_is_empty": false
+                }
+            },
+            "_must_recharge": false,
+            "_name": "Magnezone",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": false,
+            "_shiny": false,
+            "_species": "magnezone",
+            "_stats": {
+                "hp": 255,
+                "atk": 122,
+                "def": 241,
+                "spa": 267,
+                "spd": 199,
+                "spe": 149
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": "STEEL"
+        },
+        "p1: Mewtwo": {
+            "_ability": "unnerve",
+            "_active": false,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 275,
+            "_effects": {},
+            "_first_turn": false,
+            "_gender": "NEUTRAL",
+            "_item": "leftovers",
+            "_last_details": "Mewtwo, L73",
+            "_last_request": {
+                "ident": "p1: Mewtwo",
+                "details": "Mewtwo, L73",
+                "condition": "275/275",
+                "active": false,
+                "stats": {
+                    "atk": 165,
+                    "def": 174,
+                    "spa": 267,
+                    "spd": 174,
+                    "spe": 232
+                },
+                "moves": [
+                    "recover",
+                    "aurasphere",
+                    "nastyplot",
+                    "psystrike"
+                ],
+                "baseAbility": "unnerve",
+                "item": "leftovers",
+                "pokeball": "pokeball",
+                "ability": "unnerve",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Fighting",
+                "terastallized": ""
+            },
+            "_level": 73,
+            "_max_hp": 275,
+            "_moves": {
+                "recover": {
+                    "_base_power_override": null,
+                    "_current_pp": 8,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "recover",
+                    "_is_empty": false
+                },
+                "aurasphere": {
+                    "_base_power_override": null,
+                    "_current_pp": 32,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "aurasphere",
+                    "_is_empty": false
+                },
+                "nastyplot": {
+                    "_base_power_override": null,
+                    "_current_pp": 32,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "nastyplot",
+                    "_is_empty": false
+                },
+                "psystrike": {
+                    "_base_power_override": null,
+                    "_current_pp": 16,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "psystrike",
+                    "_is_empty": false
+                }
+            },
+            "_must_recharge": false,
+            "_name": "Mewtwo",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": false,
+            "_shiny": false,
+            "_species": "mewtwo",
+            "_stats": {
+                "hp": 275,
+                "atk": 165,
+                "def": 174,
+                "spa": 267,
+                "spd": 174,
+                "spe": 232
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": null
+        }
+    },
+    "_used_dynamax": false,
+    "_used_mega_evolve": false,
+    "_used_tera": false,
+    "_used_z_move": false,
+    "_weather": {},
+    "_won": null,
+    "_active_pokemon": {
+        "p1a": {
+            "_ability": "vitalspirit",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 252,
+            "_effects": {},
+            "_first_turn": true,
+            "_gender": "MALE",
+            "_item": "sitrusberry",
+            "_last_details": "Delibird, M",
+            "_last_request": {
+                "ident": "p1: Delibird",
+                "details": "Delibird, M",
+                "condition": "252/252",
+                "active": true,
+                "stats": {
+                    "atk": 167,
+                    "def": 147,
+                    "spa": 187,
+                    "spd": 147,
+                    "spe": 207
+                },
+                "moves": [
+                    "bravebird",
+                    "helpinghand",
+                    "fakeout",
+                    "icywind"
+                ],
+                "baseAbility": "vitalspirit",
+                "item": "sitrusberry",
+                "pokeball": "pokeball",
+                "ability": "vitalspirit",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Steel",
+                "terastallized": ""
+            },
+            "_level": 100,
+            "_max_hp": 252,
+            "_moves": {
+                "bravebird": {
+                    "_base_power_override": null,
+                    "_current_pp": 24,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "bravebird",
+                    "_is_empty": false
+                },
+                "helpinghand": {
+                    "_base_power_override": null,
+                    "_current_pp": 32,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "helpinghand",
+                    "_is_empty": false
+                },
+                "fakeout": {
+                    "_base_power_override": null,
+                    "_current_pp": 16,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "fakeout",
+                    "_is_empty": false
+                },
+                "icywind": {
+                    "_base_power_override": null,
+                    "_current_pp": 24,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "icywind",
+                    "_is_empty": false
+                }
+            },
+            "_must_recharge": false,
+            "_name": "Delibird",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": true,
+            "_shiny": false,
+            "_species": "delibird",
+            "_stats": {
+                "hp": 252,
+                "atk": 167,
+                "def": 147,
+                "spa": 187,
+                "spd": 147,
+                "spe": 207
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": "FLYING"
+        },
+        "p1b": {
+            "_ability": "clearbody",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 275,
+            "_effects": {},
+            "_first_turn": true,
+            "_gender": "MALE",
+            "_item": "assaultvest",
+            "_last_details": "Tentacruel, L85, M",
+            "_last_request": {
+                "ident": "p1: Tentacruel",
+                "details": "Tentacruel, L85, M",
+                "condition": "275/275",
+                "active": true,
+                "stats": {
+                    "atk": 168,
+                    "def": 159,
+                    "spa": 185,
+                    "spd": 253,
+                    "spe": 219
+                },
+                "moves": [
+                    "acidspray",
+                    "knockoff",
+                    "hydropump",
+                    "sludgebomb"
+                ],
+                "baseAbility": "clearbody",
+                "item": "assaultvest",
+                "pokeball": "pokeball",
+                "ability": "clearbody",
+                "commanding": false,
+                "reviving": false,
+                "teraType": "Grass",
+                "terastallized": ""
+            },
+            "_level": 85,
+            "_max_hp": 275,
+            "_moves": {
+                "acidspray": {
+                    "_base_power_override": null,
+                    "_current_pp": 32,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "acidspray",
+                    "_is_empty": false
+                },
+                "knockoff": {
+                    "_base_power_override": null,
+                    "_current_pp": 32,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "knockoff",
+                    "_is_empty": false
+                },
+                "hydropump": {
+                    "_base_power_override": null,
+                    "_current_pp": 8,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "hydropump",
+                    "_is_empty": false
+                },
+                "sludgebomb": {
+                    "_base_power_override": null,
+                    "_current_pp": 16,
+                    "_dynamaxed_move": null,
+                    "_gen": 9,
+                    "_id": "sludgebomb",
+                    "_is_empty": false
+                }
+            },
+            "_must_recharge": false,
+            "_name": "Tentacruel",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": true,
+            "_shiny": false,
+            "_species": "tentacruel",
+            "_stats": {
+                "hp": 275,
+                "atk": 168,
+                "def": 159,
+                "spa": 185,
+                "spd": 253,
+                "spe": 219
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": "POISON"
+        }
+    },
+    "_available_moves": [
+        [
+            {
+                "_base_power_override": null,
+                "_current_pp": 24,
+                "_dynamaxed_move": null,
+                "_gen": 9,
+                "_id": "bravebird",
+                "_is_empty": false
+            },
+            {
+                "_base_power_override": null,
+                "_current_pp": 32,
+                "_dynamaxed_move": null,
+                "_gen": 9,
+                "_id": "helpinghand",
+                "_is_empty": false
+            },
+            {
+                "_base_power_override": null,
+                "_current_pp": 16,
+                "_dynamaxed_move": null,
+                "_gen": 9,
+                "_id": "fakeout",
+                "_is_empty": false
+            },
+            {
+                "_base_power_override": null,
+                "_current_pp": 24,
+                "_dynamaxed_move": null,
+                "_gen": 9,
+                "_id": "icywind",
+                "_is_empty": false
+            }
+        ],
+        [
+            {
+                "_base_power_override": null,
+                "_current_pp": 32,
+                "_dynamaxed_move": null,
+                "_gen": 9,
+                "_id": "acidspray",
+                "_is_empty": false
+            },
+            {
+                "_base_power_override": null,
+                "_current_pp": 32,
+                "_dynamaxed_move": null,
+                "_gen": 9,
+                "_id": "knockoff",
+                "_is_empty": false
+            },
+            {
+                "_base_power_override": null,
+                "_current_pp": 8,
+                "_dynamaxed_move": null,
+                "_gen": 9,
+                "_id": "hydropump",
+                "_is_empty": false
+            },
+            {
+                "_base_power_override": null,
+                "_current_pp": 16,
+                "_dynamaxed_move": null,
+                "_gen": 9,
+                "_id": "sludgebomb",
+                "_is_empty": false
+            }
+        ]
+    ],
+    "_available_switches": [
+        [
+            {
+                "_ability": "aftermath",
+                "_active": false,
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 314,
+                "_effects": {},
+                "_first_turn": false,
+                "_gender": "FEMALE",
+                "_item": "lifeorb",
+                "_last_details": "Skuntank, L85, F",
+                "_last_request": {
+                    "ident": "p1: Skuntank",
+                    "details": "Skuntank, L85, F",
+                    "condition": "314/314",
+                    "active": false,
+                    "stats": {
+                        "atk": 207,
+                        "def": 163,
+                        "spa": 169,
+                        "spd": 152,
+                        "spe": 192
+                    },
+                    "moves": [
+                        "gunkshot",
+                        "knockoff",
+                        "toxicspikes",
+                        "fireblast"
+                    ],
+                    "baseAbility": "aftermath",
+                    "item": "lifeorb",
+                    "pokeball": "pokeball",
+                    "ability": "aftermath",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Flying",
+                    "terastallized": ""
+                },
+                "_level": 85,
+                "_max_hp": 314,
+                "_moves": {
+                    "gunkshot": {
+                        "_base_power_override": null,
+                        "_current_pp": 8,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "gunkshot",
+                        "_is_empty": false
+                    },
+                    "knockoff": {
+                        "_base_power_override": null,
+                        "_current_pp": 32,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "knockoff",
+                        "_is_empty": false
+                    },
+                    "toxicspikes": {
+                        "_base_power_override": null,
+                        "_current_pp": 32,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "toxicspikes",
+                        "_is_empty": false
+                    },
+                    "fireblast": {
+                        "_base_power_override": null,
+                        "_current_pp": 8,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "fireblast",
+                        "_is_empty": false
+                    }
+                },
+                "_must_recharge": false,
+                "_name": "Skuntank",
+                "_preparing_move": null,
+                "_preparing_target": null,
+                "_protect_counter": 0,
+                "_revealed": false,
+                "_shiny": false,
+                "_species": "skuntank",
+                "_stats": {
+                    "hp": 314,
+                    "atk": 207,
+                    "def": 163,
+                    "spa": 169,
+                    "spd": 152,
+                    "spe": 192
+                },
+                "_status": null,
+                "_status_counter": 0,
+                "_temporary_ability": null,
+                "_temporary_types": [],
+                "_terastallized": false,
+                "_terastallized_type": null,
+                "_type_2": "DARK"
+            },
+            {
+                "_ability": "magicguard",
+                "_active": false,
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 307,
+                "_effects": {},
+                "_first_turn": false,
+                "_gender": "MALE",
+                "_item": "lifeorb",
+                "_last_details": "Clefable, L87, M",
+                "_last_request": {
+                    "ident": "p1: Clefable",
+                    "details": "Clefable, L87, M",
+                    "condition": "307/307",
+                    "active": false,
+                    "stats": {
+                        "atk": 172,
+                        "def": 177,
+                        "spa": 215,
+                        "spd": 206,
+                        "spe": 154
+                    },
+                    "moves": [
+                        "icywind",
+                        "moonblast",
+                        "knockoff",
+                        "healpulse"
+                    ],
+                    "baseAbility": "magicguard",
+                    "item": "lifeorb",
+                    "pokeball": "pokeball",
+                    "ability": "magicguard",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Fire",
+                    "terastallized": ""
+                },
+                "_level": 87,
+                "_max_hp": 307,
+                "_moves": {
+                    "icywind": {
+                        "_base_power_override": null,
+                        "_current_pp": 24,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "icywind",
+                        "_is_empty": false
+                    },
+                    "moonblast": {
+                        "_base_power_override": null,
+                        "_current_pp": 24,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "moonblast",
+                        "_is_empty": false
+                    },
+                    "knockoff": {
+                        "_base_power_override": null,
+                        "_current_pp": 32,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "knockoff",
+                        "_is_empty": false
+                    },
+                    "healpulse": {
+                        "_base_power_override": null,
+                        "_current_pp": 16,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "healpulse",
+                        "_is_empty": false
+                    }
+                },
+                "_must_recharge": false,
+                "_name": "Clefable",
+                "_preparing_move": null,
+                "_preparing_target": null,
+                "_protect_counter": 0,
+                "_revealed": false,
+                "_shiny": false,
+                "_species": "clefable",
+                "_stats": {
+                    "hp": 307,
+                    "atk": 172,
+                    "def": 177,
+                    "spa": 215,
+                    "spd": 206,
+                    "spe": 154
+                },
+                "_status": null,
+                "_status_counter": 0,
+                "_temporary_ability": null,
+                "_temporary_types": [],
+                "_terastallized": false,
+                "_terastallized_type": null,
+                "_type_2": null
+            },
+            {
+                "_ability": "sturdy",
+                "_active": false,
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 255,
+                "_effects": {},
+                "_first_turn": false,
+                "_gender": "NEUTRAL",
+                "_item": "assaultvest",
+                "_last_details": "Magnezone, L84",
+                "_last_request": {
+                    "ident": "p1: Magnezone",
+                    "details": "Magnezone, L84",
+                    "condition": "255/255",
+                    "active": false,
+                    "stats": {
+                        "atk": 122,
+                        "def": 241,
+                        "spa": 267,
+                        "spd": 199,
+                        "spe": 149
+                    },
+                    "moves": [
+                        "electroweb",
+                        "bodypress",
+                        "flashcannon",
+                        "thunderbolt"
+                    ],
+                    "baseAbility": "sturdy",
+                    "item": "assaultvest",
+                    "pokeball": "pokeball",
+                    "ability": "sturdy",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Flying",
+                    "terastallized": ""
+                },
+                "_level": 84,
+                "_max_hp": 255,
+                "_moves": {
+                    "electroweb": {
+                        "_base_power_override": null,
+                        "_current_pp": 24,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "electroweb",
+                        "_is_empty": false
+                    },
+                    "bodypress": {
+                        "_base_power_override": null,
+                        "_current_pp": 16,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "bodypress",
+                        "_is_empty": false
+                    },
+                    "flashcannon": {
+                        "_base_power_override": null,
+                        "_current_pp": 16,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "flashcannon",
+                        "_is_empty": false
+                    },
+                    "thunderbolt": {
+                        "_base_power_override": null,
+                        "_current_pp": 24,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "thunderbolt",
+                        "_is_empty": false
+                    }
+                },
+                "_must_recharge": false,
+                "_name": "Magnezone",
+                "_preparing_move": null,
+                "_preparing_target": null,
+                "_protect_counter": 0,
+                "_revealed": false,
+                "_shiny": false,
+                "_species": "magnezone",
+                "_stats": {
+                    "hp": 255,
+                    "atk": 122,
+                    "def": 241,
+                    "spa": 267,
+                    "spd": 199,
+                    "spe": 149
+                },
+                "_status": null,
+                "_status_counter": 0,
+                "_temporary_ability": null,
+                "_temporary_types": [],
+                "_terastallized": false,
+                "_terastallized_type": null,
+                "_type_2": "STEEL"
+            },
+            {
+                "_ability": "unnerve",
+                "_active": false,
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 275,
+                "_effects": {},
+                "_first_turn": false,
+                "_gender": "NEUTRAL",
+                "_item": "leftovers",
+                "_last_details": "Mewtwo, L73",
+                "_last_request": {
+                    "ident": "p1: Mewtwo",
+                    "details": "Mewtwo, L73",
+                    "condition": "275/275",
+                    "active": false,
+                    "stats": {
+                        "atk": 165,
+                        "def": 174,
+                        "spa": 267,
+                        "spd": 174,
+                        "spe": 232
+                    },
+                    "moves": [
+                        "recover",
+                        "aurasphere",
+                        "nastyplot",
+                        "psystrike"
+                    ],
+                    "baseAbility": "unnerve",
+                    "item": "leftovers",
+                    "pokeball": "pokeball",
+                    "ability": "unnerve",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Fighting",
+                    "terastallized": ""
+                },
+                "_level": 73,
+                "_max_hp": 275,
+                "_moves": {
+                    "recover": {
+                        "_base_power_override": null,
+                        "_current_pp": 8,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "recover",
+                        "_is_empty": false
+                    },
+                    "aurasphere": {
+                        "_base_power_override": null,
+                        "_current_pp": 32,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "aurasphere",
+                        "_is_empty": false
+                    },
+                    "nastyplot": {
+                        "_base_power_override": null,
+                        "_current_pp": 32,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "nastyplot",
+                        "_is_empty": false
+                    },
+                    "psystrike": {
+                        "_base_power_override": null,
+                        "_current_pp": 16,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "psystrike",
+                        "_is_empty": false
+                    }
+                },
+                "_must_recharge": false,
+                "_name": "Mewtwo",
+                "_preparing_move": null,
+                "_preparing_target": null,
+                "_protect_counter": 0,
+                "_revealed": false,
+                "_shiny": false,
+                "_species": "mewtwo",
+                "_stats": {
+                    "hp": 275,
+                    "atk": 165,
+                    "def": 174,
+                    "spa": 267,
+                    "spd": 174,
+                    "spe": 232
+                },
+                "_status": null,
+                "_status_counter": 0,
+                "_temporary_ability": null,
+                "_temporary_types": [],
+                "_terastallized": false,
+                "_terastallized_type": null,
+                "_type_2": null
+            }
+        ],
+        [
+            {
+                "_ability": "aftermath",
+                "_active": false,
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 314,
+                "_effects": {},
+                "_first_turn": false,
+                "_gender": "FEMALE",
+                "_item": "lifeorb",
+                "_last_details": "Skuntank, L85, F",
+                "_last_request": {
+                    "ident": "p1: Skuntank",
+                    "details": "Skuntank, L85, F",
+                    "condition": "314/314",
+                    "active": false,
+                    "stats": {
+                        "atk": 207,
+                        "def": 163,
+                        "spa": 169,
+                        "spd": 152,
+                        "spe": 192
+                    },
+                    "moves": [
+                        "gunkshot",
+                        "knockoff",
+                        "toxicspikes",
+                        "fireblast"
+                    ],
+                    "baseAbility": "aftermath",
+                    "item": "lifeorb",
+                    "pokeball": "pokeball",
+                    "ability": "aftermath",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Flying",
+                    "terastallized": ""
+                },
+                "_level": 85,
+                "_max_hp": 314,
+                "_moves": {
+                    "gunkshot": {
+                        "_base_power_override": null,
+                        "_current_pp": 8,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "gunkshot",
+                        "_is_empty": false
+                    },
+                    "knockoff": {
+                        "_base_power_override": null,
+                        "_current_pp": 32,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "knockoff",
+                        "_is_empty": false
+                    },
+                    "toxicspikes": {
+                        "_base_power_override": null,
+                        "_current_pp": 32,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "toxicspikes",
+                        "_is_empty": false
+                    },
+                    "fireblast": {
+                        "_base_power_override": null,
+                        "_current_pp": 8,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "fireblast",
+                        "_is_empty": false
+                    }
+                },
+                "_must_recharge": false,
+                "_name": "Skuntank",
+                "_preparing_move": null,
+                "_preparing_target": null,
+                "_protect_counter": 0,
+                "_revealed": false,
+                "_shiny": false,
+                "_species": "skuntank",
+                "_stats": {
+                    "hp": 314,
+                    "atk": 207,
+                    "def": 163,
+                    "spa": 169,
+                    "spd": 152,
+                    "spe": 192
+                },
+                "_status": null,
+                "_status_counter": 0,
+                "_temporary_ability": null,
+                "_temporary_types": [],
+                "_terastallized": false,
+                "_terastallized_type": null,
+                "_type_2": "DARK"
+            },
+            {
+                "_ability": "magicguard",
+                "_active": false,
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 307,
+                "_effects": {},
+                "_first_turn": false,
+                "_gender": "MALE",
+                "_item": "lifeorb",
+                "_last_details": "Clefable, L87, M",
+                "_last_request": {
+                    "ident": "p1: Clefable",
+                    "details": "Clefable, L87, M",
+                    "condition": "307/307",
+                    "active": false,
+                    "stats": {
+                        "atk": 172,
+                        "def": 177,
+                        "spa": 215,
+                        "spd": 206,
+                        "spe": 154
+                    },
+                    "moves": [
+                        "icywind",
+                        "moonblast",
+                        "knockoff",
+                        "healpulse"
+                    ],
+                    "baseAbility": "magicguard",
+                    "item": "lifeorb",
+                    "pokeball": "pokeball",
+                    "ability": "magicguard",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Fire",
+                    "terastallized": ""
+                },
+                "_level": 87,
+                "_max_hp": 307,
+                "_moves": {
+                    "icywind": {
+                        "_base_power_override": null,
+                        "_current_pp": 24,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "icywind",
+                        "_is_empty": false
+                    },
+                    "moonblast": {
+                        "_base_power_override": null,
+                        "_current_pp": 24,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "moonblast",
+                        "_is_empty": false
+                    },
+                    "knockoff": {
+                        "_base_power_override": null,
+                        "_current_pp": 32,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "knockoff",
+                        "_is_empty": false
+                    },
+                    "healpulse": {
+                        "_base_power_override": null,
+                        "_current_pp": 16,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "healpulse",
+                        "_is_empty": false
+                    }
+                },
+                "_must_recharge": false,
+                "_name": "Clefable",
+                "_preparing_move": null,
+                "_preparing_target": null,
+                "_protect_counter": 0,
+                "_revealed": false,
+                "_shiny": false,
+                "_species": "clefable",
+                "_stats": {
+                    "hp": 307,
+                    "atk": 172,
+                    "def": 177,
+                    "spa": 215,
+                    "spd": 206,
+                    "spe": 154
+                },
+                "_status": null,
+                "_status_counter": 0,
+                "_temporary_ability": null,
+                "_temporary_types": [],
+                "_terastallized": false,
+                "_terastallized_type": null,
+                "_type_2": null
+            },
+            {
+                "_ability": "sturdy",
+                "_active": false,
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 255,
+                "_effects": {},
+                "_first_turn": false,
+                "_gender": "NEUTRAL",
+                "_item": "assaultvest",
+                "_last_details": "Magnezone, L84",
+                "_last_request": {
+                    "ident": "p1: Magnezone",
+                    "details": "Magnezone, L84",
+                    "condition": "255/255",
+                    "active": false,
+                    "stats": {
+                        "atk": 122,
+                        "def": 241,
+                        "spa": 267,
+                        "spd": 199,
+                        "spe": 149
+                    },
+                    "moves": [
+                        "electroweb",
+                        "bodypress",
+                        "flashcannon",
+                        "thunderbolt"
+                    ],
+                    "baseAbility": "sturdy",
+                    "item": "assaultvest",
+                    "pokeball": "pokeball",
+                    "ability": "sturdy",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Flying",
+                    "terastallized": ""
+                },
+                "_level": 84,
+                "_max_hp": 255,
+                "_moves": {
+                    "electroweb": {
+                        "_base_power_override": null,
+                        "_current_pp": 24,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "electroweb",
+                        "_is_empty": false
+                    },
+                    "bodypress": {
+                        "_base_power_override": null,
+                        "_current_pp": 16,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "bodypress",
+                        "_is_empty": false
+                    },
+                    "flashcannon": {
+                        "_base_power_override": null,
+                        "_current_pp": 16,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "flashcannon",
+                        "_is_empty": false
+                    },
+                    "thunderbolt": {
+                        "_base_power_override": null,
+                        "_current_pp": 24,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "thunderbolt",
+                        "_is_empty": false
+                    }
+                },
+                "_must_recharge": false,
+                "_name": "Magnezone",
+                "_preparing_move": null,
+                "_preparing_target": null,
+                "_protect_counter": 0,
+                "_revealed": false,
+                "_shiny": false,
+                "_species": "magnezone",
+                "_stats": {
+                    "hp": 255,
+                    "atk": 122,
+                    "def": 241,
+                    "spa": 267,
+                    "spd": 199,
+                    "spe": 149
+                },
+                "_status": null,
+                "_status_counter": 0,
+                "_temporary_ability": null,
+                "_temporary_types": [],
+                "_terastallized": false,
+                "_terastallized_type": null,
+                "_type_2": "STEEL"
+            },
+            {
+                "_ability": "unnerve",
+                "_active": false,
+                "_boosts": {
+                    "accuracy": 0,
+                    "atk": 0,
+                    "def": 0,
+                    "evasion": 0,
+                    "spa": 0,
+                    "spd": 0,
+                    "spe": 0
+                },
+                "_current_hp": 275,
+                "_effects": {},
+                "_first_turn": false,
+                "_gender": "NEUTRAL",
+                "_item": "leftovers",
+                "_last_details": "Mewtwo, L73",
+                "_last_request": {
+                    "ident": "p1: Mewtwo",
+                    "details": "Mewtwo, L73",
+                    "condition": "275/275",
+                    "active": false,
+                    "stats": {
+                        "atk": 165,
+                        "def": 174,
+                        "spa": 267,
+                        "spd": 174,
+                        "spe": 232
+                    },
+                    "moves": [
+                        "recover",
+                        "aurasphere",
+                        "nastyplot",
+                        "psystrike"
+                    ],
+                    "baseAbility": "unnerve",
+                    "item": "leftovers",
+                    "pokeball": "pokeball",
+                    "ability": "unnerve",
+                    "commanding": false,
+                    "reviving": false,
+                    "teraType": "Fighting",
+                    "terastallized": ""
+                },
+                "_level": 73,
+                "_max_hp": 275,
+                "_moves": {
+                    "recover": {
+                        "_base_power_override": null,
+                        "_current_pp": 8,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "recover",
+                        "_is_empty": false
+                    },
+                    "aurasphere": {
+                        "_base_power_override": null,
+                        "_current_pp": 32,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "aurasphere",
+                        "_is_empty": false
+                    },
+                    "nastyplot": {
+                        "_base_power_override": null,
+                        "_current_pp": 32,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "nastyplot",
+                        "_is_empty": false
+                    },
+                    "psystrike": {
+                        "_base_power_override": null,
+                        "_current_pp": 16,
+                        "_dynamaxed_move": null,
+                        "_gen": 9,
+                        "_id": "psystrike",
+                        "_is_empty": false
+                    }
+                },
+                "_must_recharge": false,
+                "_name": "Mewtwo",
+                "_preparing_move": null,
+                "_preparing_target": null,
+                "_protect_counter": 0,
+                "_revealed": false,
+                "_shiny": false,
+                "_species": "mewtwo",
+                "_stats": {
+                    "hp": 275,
+                    "atk": 165,
+                    "def": 174,
+                    "spa": 267,
+                    "spd": 174,
+                    "spe": 232
+                },
+                "_status": null,
+                "_status_counter": 0,
+                "_temporary_ability": null,
+                "_temporary_types": [],
+                "_terastallized": false,
+                "_terastallized_type": null,
+                "_type_2": null
+            }
+        ]
+    ],
+    "_can_dynamax": [
+        false,
+        false
+    ],
+    "_can_mega_evolve": [
+        false,
+        false
+    ],
+    "_can_tera": [
+        true,
+        true
+    ],
+    "_can_z_move": [
+        false,
+        false
+    ],
+    "_force_switch": [
+        false,
+        false
+    ],
+    "_maybe_trapped": [
+        false,
+        false
+    ],
+    "_move_to_pokemon_id": {},
+    "_opponent_active_pokemon": {
+        "p2a": {
+            "_ability": "multitype",
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 100,
+            "_effects": {},
+            "_first_turn": true,
+            "_gender": "NEUTRAL",
+            "_item": "unknown_item",
+            "_last_details": "Arceus-Flying, L70",
+            "_last_request": {},
+            "_level": 70,
+            "_max_hp": 100,
+            "_moves": {},
+            "_must_recharge": false,
+            "_name": "Arceus",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": true,
+            "_shiny": false,
+            "_species": "arceusflying",
+            "_stats": {
+                "hp": null,
+                "atk": null,
+                "def": null,
+                "spa": null,
+                "spd": null,
+                "spe": null
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": null
+        },
+        "p2b": {
+            "_ability": null,
+            "_active": true,
+            "_boosts": {
+                "accuracy": 0,
+                "atk": 0,
+                "def": 0,
+                "evasion": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0
+            },
+            "_current_hp": 100,
+            "_effects": {},
+            "_first_turn": true,
+            "_gender": "MALE",
+            "_item": "unknown_item",
+            "_last_details": "Ceruledge, L80, M",
+            "_last_request": {},
+            "_level": 80,
+            "_max_hp": 100,
+            "_moves": {},
+            "_must_recharge": false,
+            "_name": "Ceruledge",
+            "_preparing_move": null,
+            "_preparing_target": null,
+            "_protect_counter": 0,
+            "_revealed": true,
+            "_shiny": false,
+            "_species": "ceruledge",
+            "_stats": {
+                "hp": null,
+                "atk": null,
+                "def": null,
+                "spa": null,
+                "spd": null,
+                "spe": null
+            },
+            "_status": null,
+            "_status_counter": 0,
+            "_temporary_ability": null,
+            "_temporary_types": [],
+            "_terastallized": false,
+            "_terastallized_type": null,
+            "_type_2": "GHOST"
+        }
+    },
+    "_trapped": [
+        false,
+        false
+    ]
+}

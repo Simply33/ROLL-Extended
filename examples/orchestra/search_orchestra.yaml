@@ -1,0 +1,48 @@
+orchestra_args:
+  start: verifier
+  terminal: answer
+
+  nodes:
+    - role: verifier
+      parser: verifier_parser
+      agent_system_template: ${verifier_system_template}
+      agent_template: ${verifier_template}
+    - role: search
+      parser: search_answer_parser
+      agent_system_template: ${search_system_template}
+      agent_template: ${search_template}
+    - role: answer
+      parser: search_answer_parser
+      agent_system_template: ${answer_system_template}
+      agent_template: ${answer_template}
+
+  edges: 
+    - from_agent: verifier
+      to_agent: answer
+      weight: 1
+    - from_agent: verifier
+      to_agent: search
+      weight: 5
+    - from_agent: search
+      to_agent: verifier
+      weight: 5
+
+  orchestra_cls: src.pipeline.agentic.orchestra.SearchOrchestra
+
+verifier_system_template: You're a helpful assistant. You are a good verifier.
+verifier_template: |
+  Turn {turn_idx}:
+  team_context:
+  {team_context}
+
+search_system_template: You're a helpful assistant. You are a good searcher.
+search_template: |
+  Turn {turn_idx}:
+  team_context:
+  {team_context}
+
+answer_system_template: You're a helpful assistant. You are a good answer.
+answer_template: |
+  Turn {turn_idx}:
+  team_context:
+  {team_context}
